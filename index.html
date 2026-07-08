@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prakriti — Handmade Organic Skincare</title>
+  <meta name="description" content="Prakriti — handmade organic skincare crafted in small batches with oatmeal, honey, aloe vera, herbs and fruit powders. Gentle on sensitive skin. Delhi NCR & online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <a href="#top" class="logo">
+      <svg class="logo-leaf" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2C7 7 4 11 4 15a8 8 0 0 0 16 0c0-4-3-8-8-13Zm0 18.5c-1.5-2.5-2-5.5 0-9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <span>Prakriti</span>
+    </a>
+    <nav class="site-nav">
+      <a href="#catalog" class="nav-pill">Products</a>
+      <a href="#story" class="nav-pill">Our Story</a>
+      <a href="#contact" class="nav-pill nav-pill--solid">Order on WhatsApp</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Handmade&nbsp;✿&nbsp;Organic&nbsp;✿&nbsp;Small&nbsp;Batch&nbsp;✿&nbsp;Gentle&nbsp;✿&nbsp;</span>
+        <span>Handmade&nbsp;✿&nbsp;Organic&nbsp;✿&nbsp;Small&nbsp;Batch&nbsp;✿&nbsp;Gentle&nbsp;✿&nbsp;</span>
+      </div>
+    </div>
+
+    <div class="hero-inner">
+      <p class="hero-kicker">Handmade organic skincare</p>
+      <h1 class="hero-title">Nature,<br>bar by bar.</h1>
+      <p class="hero-sub">Small-batch soaps, face packs, scrubs &amp; hair oils crafted with
+        oatmeal, honey, aloe vera, herbs and fruit powders — gentle enough for the most
+        sensitive skin.</p>
+      <div class="hero-actions">
+        <a href="#catalog" class="btn btn--solid">Shop the range</a>
+        <a href="#story" class="btn btn--outline">Why handmade?</a>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <!-- stylised soap + leaves illustration -->
+      <svg viewBox="0 0 420 420">
+        <circle cx="210" cy="210" r="190" fill="var(--green-tint)"/>
+        <g transform="rotate(-8 210 230)">
+          <rect x="90" y="150" width="240" height="150" rx="26" fill="#E9D8B4"/>
+          <path d="M90 196 q30 -18 60 0 t60 0 t60 0 t60 0 v-20 a26 26 0 0 0 -26 -26 h-188 a26 26 0 0 0 -26 26 Z" fill="#F6EDD8"/>
+          <circle cx="140" cy="240" r="4" fill="#B79A62"/>
+          <circle cx="180" cy="266" r="3" fill="#B79A62"/>
+          <circle cx="236" cy="248" r="4" fill="#B79A62"/>
+          <circle cx="284" cy="270" r="3" fill="#B79A62"/>
+          <circle cx="262" cy="222" r="3" fill="#B79A62"/>
+          <text x="210" y="235" text-anchor="middle" font-family="Anton, sans-serif" font-size="26" fill="var(--green)" letter-spacing="3">PRAKRITI</text>
+        </g>
+        <g fill="var(--green)">
+          <path d="M330 108c-34 4-52 22-56 52 34-4 52-22 56-52Z"/>
+          <path d="M96 322c30-2 46-16 50-42-30 2-46 16-50 42Z" opacity=".8"/>
+          <path d="M84 96c4 26 18 40 44 44-4-26-18-40-44-44Z" opacity=".65"/>
+        </g>
+        <g stroke="var(--gold)" stroke-width="3" stroke-linecap="round" fill="none">
+          <path d="M348 250c8 8 8 20 0 28M362 242c12 12 12 32 0 44"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============ VALUES STRIP ============ -->
+  <section class="values" aria-label="What we stand for">
+    <div class="values-track">
+      <span class="value-chip">🌿 100% Organic</span>
+      <span class="value-chip">🤲 Handmade in small batches</span>
+      <span class="value-chip">🧴 No harsh chemicals</span>
+      <span class="value-chip">💧 Kind to sensitive skin</span>
+      <span class="value-chip">🇮🇳 Made in Delhi NCR</span>
+    </div>
+  </section>
+
+  <!-- ============ CATALOG ============ -->
+  <main class="catalog-wrap" id="catalog">
+    <h2 class="section-title">Catalog</h2>
+    <p class="section-sub">Every batch is poured, cured and wrapped by hand. Tap a product to order it on WhatsApp.</p>
+
+    <div class="filters" role="tablist" aria-label="Filter products">
+      <button class="filter is-active" data-filter="all">All</button>
+      <button class="filter" data-filter="soap">Soaps</button>
+      <button class="filter" data-filter="facepack">Face Packs</button>
+      <button class="filter" data-filter="scrub">Scrubs</button>
+      <button class="filter" data-filter="hair">Hair Care</button>
+      <button class="filter" data-filter="hamper">Gift Hampers</button>
+    </div>
+
+    <div class="grid" id="productGrid"><!-- cards injected by js/main.js --></div>
+  </main>
+
+  <!-- ============ STORY ============ -->
+  <section class="story" id="story">
+    <div class="story-inner">
+      <h2 class="section-title section-title--light">Our Story</h2>
+      <p class="story-lede">“Prakriti” means <em>nature</em> — and that is exactly what goes into every bar.</p>
+      <p>We create handmade organic skincare using natural ingredients like oatmeal, honey,
+        aloe vera, herbs and fruit powders, carefully crafted for sensitive skin. What began
+        as home remedies made for our own family is now a small-batch label serving Delhi,
+        Gurgaon and customers across India.</p>
+      <p>No mass production. No harsh chemicals. Just ingredients you can read out loud,
+        blended slowly and cured patiently — the way skincare used to be made.</p>
+      <div class="story-badges">
+        <span>Organic</span><span>Pure</span><span>Handmade</span>
+        <span>Natural</span><span>Gentle</span><span>Trustworthy</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <h2 class="contact-title">Have a question? Then there is an answer!</h2>
+    <p class="contact-sub">Order directly on WhatsApp, or send us a note and we'll get back within a day.</p>
+
+    <form class="contact-form" id="contactForm">
+      <div class="form-row form-row--3">
+        <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+        <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+        <label>Email<input type="email" name="email" autocomplete="email"></label>
+      </div>
+      <div class="form-row">
+        <label>Message<input type="text" name="message" placeholder="e.g. I'd like a gift hamper for a wedding…"></label>
+      </div>
+      <div class="form-actions">
+        <button type="submit" class="btn btn--paper">Send via WhatsApp</button>
+        <span class="form-note" id="formNote"></span>
+      </div>
+    </form>
+
+    <footer class="site-footer">
+      <span>© Prakriti · All rights reserved</span>
+      <div class="footer-links">
+        <a href="https://instagram.com/prakriti.organics" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://facebook.com/prakriti.organics" target="_blank" rel="noopener">Facebook</a>
+        <a href="#" id="waFooterLink" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <span>Made with 🌿 in Delhi NCR</span>
+    </footer>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
